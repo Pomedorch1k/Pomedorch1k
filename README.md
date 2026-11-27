@@ -74,10 +74,9 @@
     alt="GitHub statistics"
   />
   <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pomedorch1k&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=F4F4F5&text_color=B8B8BD"
-    alt="Most used languages"
-  />
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pomedorch1k&layout=compact&langs_count=10&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0D0D0F&title_color=F4F4F5&text_color=B8B8BD"
+  alt="Most used languages"
+/>
 </p>
 <p align="center">
   <em>Thanks for stopping by. Have a good one! 🍅</em>
